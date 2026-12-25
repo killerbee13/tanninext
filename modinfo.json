@@ -1,0 +1,17 @@
+{
+  "Type": "Content",
+  "TextureSize": 32,
+  "Name": "Tannin Extension",
+  "Version": "1.0.0",
+  "Description": "Lets you make tannin from realistic alternate sources.",
+  "Website": "",
+  "ModID": "tanninext",
+  "Authors": [
+    "killerbee13"
+  ],
+  "Contributors": [],
+  "Side": "Universal",
+  "RequiredOnClient": true,
+  "RequiredOnServer": true,
+  "Dependencies": {}
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "code": "game:strongtannin",
+      "sealHours": 24,
+      "ingredients": [
+        {
+          "type": "block",
+          "name": "log-high",
+          "code": "game:log-placed-*-ud",
+          "allowedVariants": ["ebony", "redwood", "walnut"],
+          "quantity": 1
+        },
+        {
+          "type": "item",
+          "code": "game:weaktanninportion",
+          "litres": 10
+        }
+      ],
+      "output": {
+        "type": "item",
+        "code": "game:strongtanninportion",
+        "litres": 10
+      }
+    },
+    "file": "game:recipes/barrel/strongtannin.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "code": "game:strongtannin",
+      "sealHours": 24,
+      "ingredients": [
+        {
+          "type": "block",
+          "code": "game:logsection-placed-redwood-ne-ud",
+          "quantity": 1
+        },
+        {
+          "type": "item",
+          "code": "game:weaktanninportion",
+          "litres": 10
+        }
+      ],
+      "output": {
+        "type": "item",
+        "code": "game:strongtanninportion",
+        "litres": 10
+      }
+    },
+    "file": "game:recipes/barrel/strongtannin.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "code": "game:strongtannin",
+      "sealHours": 24,
+      "ingredients": [
+        {
+          "type": "block",
+          "name": "log-low",
+          "code": "game:log-placed-*-ud",
+          "allowedVariants": ["aged", "baldcypress", "birch", "kapok", "larch", "maple", "pine", "purpleheart"],
+          "quantity": 1
+        },
+        {
+          "type": "item",
+          "code": "game:weaktanninportion",
+          "litres": 5
+        }
+      ],
+      "output": {
+        "type": "item",
+        "code": "game:strongtanninportion",
+        "litres": 5
+      }
+    },
+    "file": "game:recipes/barrel/strongtannin.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "code": "game:weaktannin",
+      "sealHours": 48,
+      "ingredients": [
+        {
+          "type": "block",
+          "code": "game:peatbrick",
+          "quantity": 2
+        },
+        {
+          "type": "item",
+          "code": "game:weaktanninportion",
+          "litres": 1
+        }
+      ],
+      "output": {
+          "type": "item",
+          "code": "game:strongtanninportion",
+          "litres": 1
+        }
+    },
+    "file": "game:recipes/barrel/weaktannin.json",
+    "side": "Server"
+  }
+]

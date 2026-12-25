@@ -1,0 +1,32 @@
+tannin sources:
+	softwoods (conifers) in general "much lower in tannins"
+	
+	oak bark, acacia bark - high, historical use, but the game uses the whole logs
+	oak wood - high
+	walnut wood - condensed tannins? probably still extractable
+	walnut seeds - this is realistic but maybe a bit too out there in-game to use seeds
+	redwood wood - noted as high but no specific comparisons
+	birch, maple - noted as low, but still significant enough
+	
+	chestnut, mahogany, cherry, cedar - real sources but not in game
+	
+	larch - unknown, pretty sure it's a hardwood but it is a conifer, so tannin content is unclear. only academic search results on tannin content, so seems to not be used practically.
+	ebony?, purpleheart? - exotic, dark woods. search results for ebony kept getting clogged out by "ebonizing" other woods with tannins, so that doesn't technically answer the question but it seems a pretty safe bet that it's high in tannins. Purpleheart's color seems to be from something else but information is limited.
+	pine bark - viable with modern extraction? unclear if possible before
+	pine wood - varies. this pine seems fairly strongly colored so it may have a decent amount, but I'll put it in the lower tier anyway
+	kapok - dark wood in game, but unclear irl tannin content. kapok fiber clogs search results
+	bald cypress - very pale wood, probably very low tannins. the leaves are noted to be high in tannins though, bark unknown
+
+	aged - probably based on oak, so despite the aging there should still be some, but in-game I'd rather not compete against other uses for it so it's going in the low tier
+
+	tanbark - ground bark - possible overhaul direction
+
+	peat - see blackwater rivers
+
+	values from ancient-tools mod:
+		16->10L: oak, pine (seems questionable), walnut, acacia, redwood, ebony
+		24->10L: maple, birch, kapok
+		32->10L: larch, bald cypress, purpleheart, aged
+
+iron gall ink:
+	strong tannin + iron sulfate (what mod is this from?) - possible future direction

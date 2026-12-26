@@ -3,7 +3,7 @@
     "op": "addmerge",
     "path": "/-",
     "value": {
-      "code": "game:weaktannin",
+      "code": "weaktannin",
       "sealHours": 24,
       "ingredients": [
         {
@@ -32,7 +32,7 @@
     "op": "addmerge",
     "path": "/-",
     "value": {
-      "code": "game:weaktannin",
+      "code": "weaktannin",
       "sealHours": 24,
       "ingredients": [
         {
@@ -59,7 +59,7 @@
     "op": "addmerge",
     "path": "/-",
     "value": {
-      "code": "game:weaktannin",
+      "code": "weaktannin-low",
       "sealHours": 24,
       "ingredients": [
         {
@@ -88,7 +88,7 @@
     "op": "addmerge",
     "path": "/-",
     "value": {
-      "code": "game:weaktannin",
+      "code": "weaktannin-peat",
       "sealHours": 48,
       "ingredients": [
         {

@@ -89,6 +89,7 @@
     "path": "/-",
     "value": {
       "code": "weaktannin-peat",
+      "enabled": false,
       "sealHours": 48,
       "ingredients": [
         {

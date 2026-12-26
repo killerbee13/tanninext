@@ -7,9 +7,10 @@ tannin sources:
 	oak wood - high
 	walnut wood - condensed tannins? probably still extractable
 	walnut seeds - this is realistic but maybe a bit too out there in-game to use seeds
-		mod conflict? with material needs brown dye recipe
+		mod conflict? with material needs brown dye recipe - do it in pot instead
 		separate flesh from nut, then boil the flesh to get tannin
 			needs new models
+		I saw a video that said 10 walnuts per 2 gal (7.6 L), which is close enough to 1 walnut per liter to use that ratio here. And I added a recipe to shortcut to strong tannin, as well.
 	redwood wood - noted as high but no specific comparisons
 	birch, maple - noted as low, but still significant enough
 	
